@@ -1,10 +1,10 @@
 
 FROM nginx:alpine
 
-WORKDIR /usr/share/nginx/html
+WORKDIR app
 
 COPY . .
 
-EXPOSE 80
+EXPOSE 8000
 
 CMD ["nginx", "-g", "daemon off;"]
